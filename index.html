@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOPIFY - Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>SHOPIFY.</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#products">Products</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="checkout.html">Cart 🛒</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div>
+            <h2>Discover Your Own Style!</h2>
+            <p>Shop the latest trends at amazing prices.</p>
+            <a href="#products" class="shop-btn">Shop Now</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=700"
+             alt="Fashion Shopping">
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section id="products">
+
+        <h2>Our Best Sellers ✨</h2>
+
+        <!-- SEARCH AND CATEGORY -->
+        <div class="shop-tools">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Search your favourite products..."
+                onkeyup="searchProducts()">
+
+            <select id="categoryFilter" onchange="filterProducts()">
+                <option value="all">All Categories</option>
+                <option value="shoes">Shoes</option>
+                <option value="fashion">Fashion</option>
+                <option value="accessories">Accessories</option>
+                <option value="electronics">Electronics</option>
+            </select>
+        </div>
+
+        <!-- PRODUCT LIST -->
+        <div class="product-container">
+
+            <div class="product product-card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400" alt="Red Sneakers">
+                <h3>Red Sneakers</h3>
+                <p>₹1499</p>
+                <button onclick="addToCart('Red Sneakers',1499)">Add to Cart 🛒</button>
+            </div>
+
+            <div class="product product-card">
+                <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400" alt="Luxury Handbag">
+                <h3>Luxury Handbag</h3>
+                <p>₹1999</p>
+                <button onclick="addToCart('Luxury Handbag',1999)">Add to Cart 🛒</button>
+            </div>
+
+            <div class="product product-card">
+                <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=400" alt="Classic Watch">
+                <h3>Classic Watch</h3>
+                <p>₹2499</p>
+                <button onclick="addToCart('Classic Watch',2499)">Add to Cart 🛒</button>
+            </div>
+
+            <div class="product product-card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400" alt="Casual Shoes">
+                <h3>Casual Shoes</h3>
+                <p>₹1299</p>
+                <button onclick="addToCart('Casual Shoes',1299)">Add to Cart 🛒</button>
+            </div>
+
+            <div class="product product-card">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=400" alt="Fashion Outfit">
+                <h3>Fashion Outfit</h3>
+                <p>₹1799</p>
+                <button onclick="addToCart('Fashion Outfit',1799)">Add to Cart 🛒</button>
+            </div>
+
+            <div class="product product-card">
+                <img src="https://images.unsplash.com/photo-1551163943-3f6a855d1153?w=400" alt="Women Top">
+                <h3>Women Top</h3>
+                <p>₹899</p>
+                <button onclick="addToCart('Women Top',899)">Add to Cart 🛒</button>
+            </div>
+
+            <div class="product product-card">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400" alt="White T-Shirt">
+                <h3>White T-Shirt</h3>
+                <p>₹599</p>
+                <button onclick="addToCart('White T-Shirt',599)">Add to Cart 🛒</button>
+            </div>
+
+            <div class="product product-card">
+                <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400" alt="Fashion Heels">
+                <h3>Fashion Heels</h3>
+                <p>₹1599</p>
+                <button onclick="addToCart('Fashion Heels',1599)">Add to Cart 🛒</button>
+            </div>
+
+            <div class="product product-card">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400" alt="Headphones">
+                <h3>Headphones</h3>
+                <p>₹1299</p>
+                <button onclick="addToCart('Headphones',1299)">Add to Cart 🛒</button>
+            </div>
+
+            <div class="product product-card">
+                <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=400" alt="Designer Purse">
+                <h3>Designer Purse</h3>
+                <p>₹1499</p>
+                <button onclick="addToCart('Designer Purse',1499)">Add to Cart 🛒</button>
+            </div>
+
+            <div class="product product-card">
+                <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400" alt="Camera">
+                <h3>Camera</h3>
+                <p>₹4999</p>
+                <button onclick="addToCart('Camera',4999)">Add to Cart 🛒</button>
+            </div>
+
+            <div class="product product-card">
+                <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=400" alt="Sunglasses">
+                <h3>Stylish Sunglasses</h3>
+                <p>₹799</p>
+                <button onclick="addToCart('Stylish Sunglasses',799)">Add to Cart 🛒</button>
+            </div>
+
+            <div class="product product-card">
+                <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=400" alt="Denim">
+                <h3>Denim Collection</h3>
+                <p>₹1299</p>
+                <button onclick="addToCart('Denim Collection',1299)">Add to Cart 🛒</button>
+            </div>
+
+            <div class="product product-card">
+                <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?w=400" alt="Glasses">
+                <h3>Trendy Glasses</h3>
+                <p>₹999</p>
+                <button onclick="addToCart('Trendy Glasses',999)">Add to Cart 🛒</button>
+            </div>
+
+            <div class="product product-card">
+                <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400" alt="Backpack">
+                <h3>Travel Backpack</h3>
+                <p>₹1699</p>
+                <button onclick="addToCart('Travel Backpack',1699)">Add to Cart 🛒</button>
+            </div>
+
+            <div class="product product-card">
+                <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=400" alt="Luxury Watch">
+                <h3>Luxury Wrist Watch</h3>
+                <p>₹2999</p>
+                <button onclick="addToCart('Luxury Wrist Watch',2999)">Add to Cart 🛒</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>SHOPIFY.</h2>
+        <p>Shopping made simple.</p>
+        <p>Shopping made stylish.</p>
+        <p>© 2026 SHOPIFY. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

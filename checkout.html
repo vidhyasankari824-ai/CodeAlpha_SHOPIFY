@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - SHOPIFY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="auth-box checkout-box">
+        <h1>SHOPIFY<span>.</span></h1>
+        <h2>Your Shopping Cart 🛒</h2>
+
+        <div id="cartItems"></div>
+
+        <h3 id="totalPrice">Total: ₹0</h3>
+
+        <form onsubmit="placeOrder(event)">
+            <input type="text" placeholder="Full Name" required>
+            <input type="text" placeholder="Delivery Address" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <select id="payment" required>
+                <option value="">Select Payment Method</option>
+                <option>Cash on Delivery</option>
+                <option>UPI</option>
+            </select>
+            <button type="submit">Place Order</button>
+        </form>
+
+        <a href="index.html">← Continue Shopping</a>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
